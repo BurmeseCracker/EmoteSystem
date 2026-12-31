@@ -10,6 +10,17 @@ return {
 		swim =  "rbxassetid://119007025452432"
 	},
 
+	["GlitchPack"] = {
+        idle = "rbxassetid://119746358129482",
+		climb = "rbxassetid://91302282894680",
+		fall = "rbxassetid://100284631246078",
+		jump = "rbassetid://101553124918760",
+		run = "rbxassetid://80582666965985",
+		walk = "rbassetid://100111337369366",
+		swim = "rbassetid://73932254515337"
+	
+    },
+
 	["CuteWave"] = {
 		idle =  "rbxassetid://110604733161954",
 		climb = "rbxassetid://134283157573581",
